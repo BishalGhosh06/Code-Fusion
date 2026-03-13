@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RescueBite</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+<nav class="bg-white shadow-md">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+
+<h1 class="text-2xl font-bold text-green-600">
+RescueBite
+</h1>
+
+<div class="space-x-6">
+<a href="#" class="nav">Home</a>
+<a href="#donate" class="nav">Donate</a>
+<a href="#foodList" class="nav">Available Food</a>
+</div>
+</div>
+</nav>
+
+<section class="bg-gradient-to-r from-green-500 to-emerald-600 text-white py-24">
+
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 px-6 items-center">
+
+<div>
+<h2 class="text-5xl font-bold leading-tight">
+Reduce Food Waste & Feed Communities
+</h2>
+
+<p class="mt-6 text-lg opacity-90">
+Connects restaurants, supermarkets and food vendors with NGOs or communities to redistribute surplus food and reduce wastage.
+</p>
+
+<a href="#donate">
+<button class="hero-btn">
+Start Donating
+</button>
+</a>
+</div>
+</div>
+</section>
+
+<section class="py-16">
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 text-center px-6">
+
+<div class="stat-card">
+<h3 id="donations" class="stat-number">0</h3>
+<p>Total Donations</p>
+</div>
+
+<div class="stat-card">
+<h3 id="claimed" class="stat-number">0</h3>
+<p>Food Claimed</p>
+</div>
+
+<div class="stat-card">
+<h3 class="stat-number">100%</h3>
+<p>Waste Reduction Goal</p>
+</div>
+</div>
+</section>
+
+<section id="donate" class="max-w-5xl mx-auto px-6 pb-16">
+
+<h2 class="section-title">
+Donate Surplus Food
+</h2>
+
+<div class="card">
+
+<input id="restaurant" class="input" placeholder="Restaurant / Vendor Name">
+
+<input id="food" class="input" placeholder="Food Item">
+
+<input id="quantity" class="input" placeholder="Quantity">
+
+<input id="location" class="input" placeholder="Location">
+
+<button onclick="addFood()" class="submit-btn">
+Post Donation
+</button>
+</div>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 pb-6">
+
+<input
+id="search"
+onkeyup="searchFood()"
+class="search"
+placeholder="Search food donations..."
+>
+
+</section>
+
+<section class="max-w-6xl mx-auto px-6 pb-20">
+
+<h2 class="section-title">
+Available Donations
+</h2>
+<div id="foodList" class="grid md:grid-cols-3 gap-8"></div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
